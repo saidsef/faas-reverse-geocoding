@@ -7,7 +7,7 @@ RUN apk add --no-cache curl git && \
     go get -v && \
     go build -v -o /app/ ./...
 
-FROM docker.io/alpine:3.24
+FROM docker.io/alpine:3.25
 LABEL maintainer="Said Sef <saidsef@gmail.com> (saidsef.co.uk/)"
 
 USER nobody
